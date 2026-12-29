@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Saídas e cache geradas pelo script
+saida_pscm/
+pscm_cache/
+PSCM_dados.xlsx
+pscm.db
+~tmp_*
+log_execucao.txt
+log_erros_vigiar.txt
+comparacao_diferencas.csv
+
+# Arquivos locais
+.env
+~$*
